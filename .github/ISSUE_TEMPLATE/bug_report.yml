@@ -1,0 +1,39 @@
+name: Bug Report
+description: Report a crash, incorrect output, or YAML parsing issue in DynWeave SDK
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Operating System
+      options:
+        - Windows (win64)
+        - Linux (linux-x64)
+        - Linux (linux-arm64)
+        - macOS (universal)
+    validations:
+      required: true
+
+  - type: input
+    id: version
+    attributes:
+      label: SDK Version
+      placeholder: "e.g. v2027.0.1"
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Describe the bug, error code returned, or unexpected behavior.
+    validations:
+      required: true
+
+  - type: textarea
+    id: config
+    attributes:
+      label: Minimal YAML Model / Code Snippet
+      description: Paste a minimal YAML model or code snippet that reproduces the issue (optional).
+      render: yaml

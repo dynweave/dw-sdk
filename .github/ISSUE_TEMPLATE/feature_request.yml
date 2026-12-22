@@ -1,0 +1,41 @@
+name: Feature Request
+description: Suggest a new C API capability, YAML model feature, or platform improvement
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - C API (dynweave.h)
+        - YAML Model / Schema
+        - Simulation / Physics Behavior
+        - Build / Platform Support
+        - Documentation / Examples
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Use Case & Problem
+      description: What are you trying to build or solve, and what limitation are you hitting today?
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed Solution
+      description: Describe the API, YAML syntax, or behavior you would like to see.
+    validations:
+      required: true
+
+  - type: textarea
+    id: example
+    attributes:
+      label: Example Usage (Optional)
+      description: Share an example C snippet or YAML configuration showing how you envision using this.
+      render: yaml
